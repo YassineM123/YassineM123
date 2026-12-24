@@ -19,17 +19,17 @@ Open to full-time roles, internships and freelance projects.
 
 ## Work at ZEN Groupe
 
-| Project | Description | Tech stack |
-| --- | --- | --- |
-| Drewel (private) | App connecting users and truck drivers in the UAE, with real-time features and an admin panel. Sole developer. | Flutter, Node.js, MongoDB, React |
-| [AI-NEGOCE](https://github.com/YassineM123/AI-NEGOCE) | AI extension for an ERP. Sole developer. | React, Express, PostgreSQL |
-| Invoice automation (private) | Creates quotes and invoices from Telegram messages. Sole developer. | Python, FastAPI |
+| Project | Country | Description | Tech stack |
+| --- | --- | --- | --- |
+| Drewel (private) | UAE | App connecting users and truck drivers, with real-time features and an admin panel. Sole developer. | Flutter, Node.js, MongoDB, React |
+| [AI-NEGOCE](https://github.com/YassineM123/AI-NEGOCE) | Tunisia | AI extension for an ERP, in progress. Sole developer. | React, Express, PostgreSQL |
+| Invoice automation (private) | France | Creates quotes and invoices from Telegram messages. Sole developer. | Python, FastAPI |
 
 ## Personal projects
 
 | Project | Description | Tech stack |
 | --- | --- | --- |
-| RouteFlow (private) | Delivery route optimization app. | Flutter, NestJS, PostgreSQL |
+| RouteFlow (private) | Delivery route optimization app for drivers in France. | Flutter, NestJS, PostgreSQL |
 | [Zain Cosmetic](https://github.com/YassineM123/Zain-Cosmetic) | E-commerce platform built on Saleor. | React, TypeScript, GraphQL |
 | Gold copy-trading system (private) | Executes Telegram signals on MetaTrader 5. | TypeScript, Python |
 | [Golden Signals Bot](https://github.com/YassineM123/golden-signals-bot) | Cleans, enriches and forwards trading signals on Telegram. | Python, Telethon |
