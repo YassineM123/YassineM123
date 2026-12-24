@@ -13,7 +13,7 @@
 
 ## About me
 
-I'm a full-stack developer and Computer Science student at ISIMM, based in Nabeul, Tunisia. At ZEN Groupe, I build mobile apps, web platforms and automation tools for businesses.
+I'm a full-stack developer and Software Engineering student at ISIMM, based in Nabeul, Tunisia. At ZEN Groupe, I build mobile apps, web platforms and automation tools for businesses.
 
 Open to full-time roles, internships and freelance projects.
 
@@ -24,12 +24,12 @@ Open to full-time roles, internships and freelance projects.
 | Drewel (private) | UAE | App connecting users and truck drivers, with real-time features and an admin panel. Sole developer. | Flutter, Node.js, MongoDB, React |
 | [AI-NEGOCE](https://github.com/YassineM123/AI-NEGOCE) | Tunisia | AI extension for an ERP, in progress. Sole developer. | React, Express, PostgreSQL |
 | Invoice automation (private) | France | Creates quotes and invoices from Telegram messages. Sole developer. | Python, FastAPI |
+| RouteFlow (private) | France | Delivery route optimization app for drivers. | Flutter, NestJS, PostgreSQL |
 
 ## Personal projects
 
 | Project | Description | Tech stack |
 | --- | --- | --- |
-| RouteFlow (private) | Delivery route optimization app for drivers in France. | Flutter, NestJS, PostgreSQL |
 | [Zain Cosmetic](https://github.com/YassineM123/Zain-Cosmetic) | E-commerce platform built on Saleor. | React, TypeScript, GraphQL |
 | Gold copy-trading system (private) | Executes Telegram signals on MetaTrader 5. | TypeScript, Python |
 | [Golden Signals Bot](https://github.com/YassineM123/golden-signals-bot) | Cleans, enriches and forwards trading signals on Telegram. | Python, Telethon |
