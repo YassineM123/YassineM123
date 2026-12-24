@@ -24,7 +24,7 @@ Open to full-time roles, internships and freelance projects.
 | Drewel (private) | UAE | App connecting users and truck drivers, with real-time features and an admin panel. Sole developer. | Flutter, Node.js, MongoDB, React |
 | [AI-NEGOCE](https://github.com/YassineM123/AI-NEGOCE) | Tunisia | AI extension for an ERP, in progress. Sole developer. | React, Express, PostgreSQL |
 | Invoice automation (private) | France | Creates quotes and invoices from Telegram messages. Sole developer. | Python, FastAPI |
-| RouteFlow (private) | France | Delivery route optimization app for drivers. | Flutter, NestJS, PostgreSQL |
+| RouteFlow (private) | France | Delivery route optimization app for drivers. Built with another developer. | Flutter, NestJS, PostgreSQL |
 
 ## Personal projects
 
