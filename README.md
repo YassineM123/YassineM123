@@ -31,6 +31,8 @@ Open to full-time roles, internships and freelance projects.
 | Project | Description | Tech stack |
 | --- | --- | --- |
 | [Zain Cosmetic](https://github.com/YassineM123/Zain-Cosmetic) | E-commerce platform built on Saleor. | React, TypeScript, GraphQL |
+| [Admin Dashboard](https://github.com/YassineM123/Dashbord_Admin) | Manages orders, products and customers. | React, TypeScript, Node.js |
+| [Le Monde Ceramique](https://github.com/YassineM123/Ceramic-Website) | E-commerce website for a ceramics store. | React, TypeScript, Node.js |
 | Gold copy-trading system (private) | Executes Telegram signals on MetaTrader 5. | TypeScript, Python |
 | [Golden Signals Bot](https://github.com/YassineM123/golden-signals-bot) | Cleans, enriches and forwards trading signals on Telegram. | Python, Telethon |
 | [MT5 Reverse Position Bot](https://github.com/YassineM123/MT5-Reverse-Position-Bot-Automatic-Reverse-Hedging-EA-Python) | Opens an automatic reverse position for each MetaTrader 5 trade. | Python, MetaTrader 5 |
