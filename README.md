@@ -1,43 +1,40 @@
-<h1 align="center">Hi there 👋, I'm Yassine Mansour</h1>
+<h1 align="center">Yassine Mansour</h1>
 <p align="center">
-  <b>Full-Stack Developer | Automation & Algorithmic Trading Enthusiast</b>
+  <b>Full-Stack & Mobile Developer at ZEN Groupe</b>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
   <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart">
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
 </p>
 
----
+## About me
 
-## 🔭 About Me
-- 🌱 I’m currently working on building advanced **trading automation bots** and scalable web solutions.
-- 💡 Passionate about backend systems, AI integration, and fintech architectures.
-- ⚡ Fun fact: I love turning complex manual workflows into clean, automated processes.
+I'm a full-stack developer and Computer Science student at ISIMM, based in Nabeul, Tunisia. At ZEN Groupe, I build mobile apps, web platforms and automation tools for businesses.
 
----
+Open to full-time roles, internships and freelance projects.
 
-## 🚀 Featured Projects
+## Work at ZEN Groupe
 
-Here are some of my top repositories:
+| Project | Description | Tech stack |
+| --- | --- | --- |
+| Drewel (private) | App connecting users and truck drivers in the UAE, with real-time features and an admin panel. Sole developer. | Flutter, Node.js, MongoDB, React |
+| [AI-NEGOCE](https://github.com/YassineM123/AI-NEGOCE) | AI extension for an ERP. Sole developer. | React, Express, PostgreSQL |
+| Invoice automation (private) | Creates quotes and invoices from Telegram messages. Sole developer. | Python, FastAPI |
 
-| Project | Description | Tech Stack |
-| :--- | :--- | :--- |
-| **[golden-signals-bot](https://github.com/YassineM123/golden-signals-bot)** | Automated Telegram bot for cleaning, enriching, and forwarding trading signals. | Python / Telethon |
-| **[MT5-Reverse-Position-Bot](https://github.com/YassineM123/MT5-Reverse-Position-Bot-Automatic-Reverse-Hedging-EA-Python)** | Fully automated MetaTrader 5 hedging bot for risk management and instant reverse positions. | Python / MT5 |
-| **[ZEN-AI-Product-Suite](https://github.com/YassineM123/ZEN-AI-Product-Suite)** | AI-powered product and automation suite. | Python |
-| **[AI-NEGOCE](https://github.com/YassineM123/AI-NEGOCE)** | Modern web platform featuring TypeScript. | TypeScript |
+## Personal projects
 
----
+| Project | Description | Tech stack |
+| --- | --- | --- |
+| RouteFlow (private) | Delivery route optimization app. | Flutter, NestJS, PostgreSQL |
+| [Zain Cosmetic](https://github.com/YassineM123/Zain-Cosmetic) | E-commerce platform built on Saleor. | React, TypeScript, GraphQL |
+| Gold copy-trading system (private) | Executes Telegram signals on MetaTrader 5. | TypeScript, Python |
+| [Golden Signals Bot](https://github.com/YassineM123/golden-signals-bot) | Cleans, enriches and forwards trading signals on Telegram. | Python, Telethon |
+| [MT5 Reverse Position Bot](https://github.com/YassineM123/MT5-Reverse-Position-Bot-Automatic-Reverse-Hedging-EA-Python) | Opens an automatic reverse position for each MetaTrader 5 trade. | Python, MetaTrader 5 |
 
-## 📊 GitHub Stats
+## Contact
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YassineM123&show_icons=true&theme=radical" alt="Yassine's GitHub Stats" />
-</p>
-
----
-
-📫 **How to reach me:** Feel free to check out my repositories or reach out via my GitHub profile!
+[LinkedIn](https://www.linkedin.com/in/mansour-yassine/)
